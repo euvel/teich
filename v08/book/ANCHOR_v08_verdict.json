@@ -1,0 +1,28 @@
+[
+ {
+  "ok": true,
+  "git_sha": "7d3081f00e5ff636e6857e9238d1ab55b6e2bc49fe089d9baebfb4b802a69b21",
+  "ref": "v08-verdict",
+  "note": "Teich v0.8.0 scored verdict: FAILED (all_pass false), judged once under PREREG_V08 (v08-prereg fbbae0db...): passed U1, S1, S3 (ratio 74), S4, M, K, N0; failed U2 (untestable as designed), U3 (p .058), U4 (4/6 pairs), S2 (mean 4.05), C1. verdict.json cb3fc3c8.... Not migrated; v0.7.0 keeps the seat. Approved for anchoring and publication by the founder 2026-12-07.",
+  "file": "v08/book/REPORT_verdict_v08_2026-12-05.md",
+  "seat_reply": {
+   "ok": true,
+   "git_sha": "7d3081f00e5ff636e6857e9238d1ab55b6e2bc49fe089d9baebfb4b802a69b21",
+   "ref": "v08-verdict",
+   "note": "Teich v0.8.0 scored verdict: FAILED (all_pass false), judged once under PREREG_V08 (v08-prereg fbbae0db...): passed U1, S1, S3 (ratio 74), S4, M, K, N0; failed U2 (untestable as designed), U3 (p .058), U4 (4/6 pairs), S2 (mean 4.05), C1. verdict.json cb3fc3c8.... Not migrated; v0.7.0 keeps the seat. Approved for anchoring and publication by the founder 2026-12-07."
+  }
+ },
+ {
+  "ok": true,
+  "git_sha": "7e2ee40eaf371f7bdce88d0fad391715ddfbacadb1a2b7ed597d924d8ad6cf97",
+  "ref": "v08-outputs",
+  "note": "Teich v0.8.0 judge outputs checksums (verdict.json, camp.json with sha256 of all 30 lives, L-SELF suite, 10-day witness replays of 14120 and 14160, run.json, table sha, memory suite), kernel teich-v08-judge 2026-12-05.",
+  "file": "v08/book/SHA256SUMS",
+  "seat_reply": {
+   "ok": true,
+   "git_sha": "7e2ee40eaf371f7bdce88d0fad391715ddfbacadb1a2b7ed597d924d8ad6cf97",
+   "ref": "v08-outputs",
+   "note": "Teich v0.8.0 judge outputs checksums (verdict.json, camp.json with sha256 of all 30 lives, L-SELF suite, 10-day witness replays of 14120 and 14160, run.json, table sha, memory suite), kernel teich-v08-judge 2026-12-05."
+  }
+ }
+]

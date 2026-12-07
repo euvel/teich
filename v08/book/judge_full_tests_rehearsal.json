@@ -1,0 +1,146 @@
+{
+ "cases": [
+  {
+   "case": "U2 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "U3 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "U4 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "S1 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "S2 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "S3 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "S4 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "C1 computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "B computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "P computes on 150-day lives",
+   "expected": null,
+   "got": null,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "C1 the re-simulated self reproduces the 150-day logged beliefs exactly",
+   "expected": true,
+   "got": true,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "K Seal v2 + no public leak on the rehearsal triple",
+   "expected": true,
+   "got": true,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "U4 (a) the minus twin differs from main by exactly one slot of J",
+   "expected": true,
+   "got": true,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "U3 FAIL: word acts replaced by uniform draws",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "S3 FAIL: the public words carry the target (outsider as informed as the self)",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "U2 FAIL: a twisted handle's reading shifted by 0.05 in every seed",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "U4 FAIL: the minus twin replaced by the main life",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "C1 FAIL: one logged belief tampered",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "S4 FAIL: every scored forecast puts zero on what happened",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  },
+  {
+   "case": "K FAIL: a slot appended to the public log",
+   "expected": false,
+   "got": false,
+   "error": null,
+   "as_expected": true
+  }
+ ],
+ "fails": [],
+ "ALL_AS_EXPECTED": true
+}

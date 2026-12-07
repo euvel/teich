@@ -1,0 +1,41 @@
+[
+ {
+  "ok": true,
+  "git_sha": "fbbae0db8c0f36b69b1ce708be54b8eae59b8ed0cc28955505725b4be6a3e24c",
+  "ref": "v08-prereg",
+  "note": "Teich v0.8.0 pre-registration (founder yes 2026-11-28): 12 main seeds x150 days + 12 noslot + 6 minus twins; gates U1-U4, S1-S4, C1, M, K, N0 with fixed bars; rehearsal 14240 unscored; departures from spec v1 declared in its section 6.",
+  "file": "v08_lab/PREREG_V08_DRAFT_2026-11-28.md",
+  "seat_reply": {
+   "ok": true,
+   "git_sha": "fbbae0db8c0f36b69b1ce708be54b8eae59b8ed0cc28955505725b4be6a3e24c",
+   "ref": "v08-prereg",
+   "note": "Teich v0.8.0 pre-registration (founder yes 2026-11-28): 12 main seeds x150 days + 12 noslot + 6 minus twins; gates U1-U4, S1-S4, C1, M, K, N0 with fixed bars; rehearsal 14240 unscored; departures from spec v1 declared in its section 6."
+  }
+ },
+ {
+  "ok": true,
+  "git_sha": "b1bf5b486d3ac75a94ec0c8472acbad9ad64063d52f37f12d1c265dada798499",
+  "ref": "v08-build-manifest",
+  "note": "Teich v0.8.0 campaign build: sha256 of every build file (creature, judge, twin, laws, beacons); every campaign kernel verifies it and refuses on mismatch.",
+  "file": "v08_lab/build/MANIFEST_camp_v08.sha256",
+  "seat_reply": {
+   "ok": true,
+   "git_sha": "b1bf5b486d3ac75a94ec0c8472acbad9ad64063d52f37f12d1c265dada798499",
+   "ref": "v08-build-manifest",
+   "note": "Teich v0.8.0 campaign build: sha256 of every build file (creature, judge, twin, laws, beacons); every campaign kernel verifies it and refuses on mismatch."
+  }
+ },
+ {
+  "ok": true,
+  "git_sha": "4ecd288c7fd53830b9de11e8ab75e59aae22cd7eaf2258b45546a2bf65b9ae1f",
+  "ref": "v08-frozen-before-rehearsal",
+  "note": "Teich v0.8.0: hashes of prereg, judge, judge tests (incl. full-length tests) and S2 bound, recorded before the unscored rehearsal (wave 0) was pushed.",
+  "file": "v08_lab/runs/FROZEN_before_wave0_2026-11-28.sha256",
+  "seat_reply": {
+   "ok": true,
+   "git_sha": "4ecd288c7fd53830b9de11e8ab75e59aae22cd7eaf2258b45546a2bf65b9ae1f",
+   "ref": "v08-frozen-before-rehearsal",
+   "note": "Teich v0.8.0: hashes of prereg, judge, judge tests (incl. full-length tests) and S2 bound, recorded before the unscored rehearsal (wave 0) was pushed."
+  }
+ }
+]

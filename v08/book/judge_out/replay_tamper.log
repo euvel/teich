@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<string>", line 27, in <module>
+    k = next(i for i, r in enumerate(sealed) if r["kind"] != "op-inputs")
+StopIteration

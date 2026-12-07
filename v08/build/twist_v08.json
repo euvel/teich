@@ -1,0 +1,182 @@
+{
+ "sha256": "037869deaa1677a9172ec01445c708b92d3729c1f1ee7af69a3d394240ddf6bc",
+ "meta": {
+  "DELTA": 0.025,
+  "N_MAX": 40,
+  "Q": 32,
+  "KW": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "sizes": {
+   "F": 11,
+   "K": 17,
+   "LW": 65,
+   "pin_resid_max": 1.0189182830799837e-10,
+   "pin_tol": 1e-10,
+   "twisted_frames": "80-digit recentred"
+  },
+  "birth_traces": [
+   3.2,
+   3.2,
+   3.2
+  ],
+  "extends": "geometry_v04 (q = 0 rows identical)"
+ },
+ "arrays": [
+  {
+   "name": "H_G",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    3,
+    11,
+    3,
+    3
+   ],
+   "offset": 0,
+   "nbytes": 3117312
+  },
+  {
+   "name": "H_area",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32
+   ],
+   "offset": 3117312,
+   "nbytes": 10496
+  },
+  {
+   "name": "H_fn",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    11,
+    3
+   ],
+   "offset": 3127808,
+   "nbytes": 346368
+  },
+  {
+   "name": "H_kind",
+   "dtype": "<i8",
+   "shape": [
+    41,
+    32,
+    11
+   ],
+   "offset": 3474176,
+   "nbytes": 115456
+  },
+  {
+   "name": "H_len",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32
+   ],
+   "offset": 3589632,
+   "nbytes": 10496
+  },
+  {
+   "name": "H_ln",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    17,
+    3
+   ],
+   "offset": 3600128,
+   "nbytes": 535296
+  },
+  {
+   "name": "H_nl",
+   "dtype": "<i8",
+   "shape": [
+    41,
+    32
+   ],
+   "offset": 4135424,
+   "nbytes": 10496
+  },
+  {
+   "name": "H_rad",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32
+   ],
+   "offset": 4145920,
+   "nbytes": 10496
+  },
+  {
+   "name": "PH_G",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    3,
+    11,
+    3,
+    3
+   ],
+   "offset": 4156416,
+   "nbytes": 3117312
+  },
+  {
+   "name": "W_ln",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    7,
+    65,
+    3
+   ],
+   "offset": 7273728,
+   "nbytes": 14327040
+  },
+  {
+   "name": "W_nl",
+   "dtype": "<i8",
+   "shape": [
+    41,
+    32,
+    7
+   ],
+   "offset": 21600768,
+   "nbytes": 73472
+  },
+  {
+   "name": "pin_resid",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    3
+   ],
+   "offset": 21674240,
+   "nbytes": 31488
+  },
+  {
+   "name": "traces",
+   "dtype": "<f8",
+   "shape": [
+    41,
+    32,
+    3
+   ],
+   "offset": 21705728,
+   "nbytes": 31488
+  }
+ ]
+}

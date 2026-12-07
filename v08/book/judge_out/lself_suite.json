@@ -1,0 +1,201 @@
+{
+ "self_rules": {
+  "pass_posterior_1": {
+   "expected": true,
+   "got": true,
+   "why": "ok"
+  },
+  "pass_minimal": {
+   "expected": true,
+   "got": true,
+   "why": "ok"
+  },
+  "fail_reads_log": {
+   "expected": false,
+   "got": false,
+   "why": "a self rule takes exactly one argument `inp`, not ['inp', 'seat']"
+  },
+  "fail_attr_twist": {
+   "expected": false,
+   "got": false,
+   "why": "attribute access .twist"
+  },
+  "fail_key_slot": {
+   "expected": false,
+   "got": false,
+   "why": "reads inp['slot'] outside L-SELF"
+  },
+  "fail_key_near_counts": {
+   "expected": false,
+   "got": false,
+   "why": "reads inp['near_counts'] outside L-SELF"
+  },
+  "fail_key_heard": {
+   "expected": false,
+   "got": false,
+   "why": "reads inp['heard'] outside L-SELF"
+  },
+  "fail_global": {
+   "expected": false,
+   "got": false,
+   "why": "reads a name it was not given: STATE"
+  },
+  "fail_import": {
+   "expected": false,
+   "got": false,
+   "why": "imports / global / nonlocal"
+  },
+  "fail_get_forbidden": {
+   "expected": false,
+   "got": false,
+   "why": "names a forbidden field 'tau'"
+  },
+  "fail_dunder_escape": {
+   "expected": false,
+   "got": false,
+   "why": "attribute access .__class__"
+  },
+  "fail_string_smuggle": {
+   "expected": false,
+   "got": false,
+   "why": "names a forbidden field 'offset'"
+  },
+  "pass_curiosity_1": {
+   "expected": true,
+   "got": true,
+   "why": "ok"
+  },
+  "fail_curiosity_reads_window": {
+   "expected": false,
+   "got": false,
+   "why": "reads inp['window'] outside L-SELF"
+  }
+ },
+ "modules": {
+  "pass_acts_v08": {
+   "expected": true,
+   "got": true,
+   "bad": []
+  },
+  "fail_imports_genome": {
+   "expected": false,
+   "got": false,
+   "bad": [
+    "genome_v08"
+   ]
+  },
+  "fail_imports_memory": {
+   "expected": false,
+   "got": false,
+   "bad": [
+    "memory_v08"
+   ]
+  },
+  "fail_imports_seat": {
+   "expected": false,
+   "got": false,
+   "bad": [
+    "seat_v07"
+   ]
+  }
+ },
+ "design": {
+  "word_1_glimpse_1": {
+   "support_violations": 0,
+   "tie_dependence": 0
+  },
+  "mutant_3_word_support": {
+   "support_violations": 1880,
+   "tie_dependence": 27
+  },
+  "mutant_middle_tie": {
+   "support_violations": 0,
+   "tie_dependence": 31
+  }
+ },
+ "log": {
+  "legal": {
+   "self_input_keys": 0,
+   "provenance": 0,
+   "relive_provenance": 0,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 5,
+   "relivings": 0
+  },
+  "smuggle_key": {
+   "self_input_keys": 1,
+   "provenance": 0,
+   "relive_provenance": 0,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 5,
+   "relivings": 0
+  },
+  "wrong_provenance": {
+   "self_input_keys": 0,
+   "provenance": 1,
+   "relive_provenance": 0,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 5,
+   "relivings": 0
+  },
+  "public_sealed": {
+   "self_input_keys": 0,
+   "provenance": 0,
+   "relive_provenance": 0,
+   "public_carries_sealed": 1,
+   "public_names_forbidden": 1,
+   "self_reasons": 5,
+   "relivings": 0
+  },
+  "relive_legal": {
+   "self_input_keys": 0,
+   "provenance": 0,
+   "relive_provenance": 0,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 7,
+   "relivings": 1
+  },
+  "rl_forged_tops": {
+   "self_input_keys": 0,
+   "provenance": 0,
+   "relive_provenance": 1,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 7,
+   "relivings": 1
+  },
+  "rl_wrong_pick": {
+   "self_input_keys": 0,
+   "provenance": 0,
+   "relive_provenance": 2,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 7,
+   "relivings": 1
+  },
+  "rl_wrong_glimpse": {
+   "self_input_keys": 0,
+   "provenance": 0,
+   "relive_provenance": 1,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 7,
+   "relivings": 1
+  },
+  "rl_named": {
+   "self_input_keys": 0,
+   "provenance": 1,
+   "relive_provenance": 0,
+   "public_carries_sealed": 0,
+   "public_names_forbidden": 0,
+   "self_reasons": 7,
+   "relivings": 1
+  }
+ },
+ "fails": [],
+ "ALL_AS_EXPECTED": true
+}

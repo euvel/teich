@@ -1,0 +1,108 @@
+{
+ "days": 150,
+ "deadline": 38000,
+ "kernels": {
+  "c1": "14120:main,14120:noslot,14121:main,14121:noslot",
+  "c2": "14122:main,14122:noslot,14123:main,14123:noslot",
+  "c3": "14124:main,14124:noslot,14160:main,14160:noslot",
+  "c4": "14161:main,14161:noslot,14162:main,14162:noslot",
+  "c5": "14163:main,14163:noslot,14164:main,14164:noslot",
+  "c6": "14200:main,14200:noslot,14201:main,14201:noslot",
+  "c7": "14120:minus:30:0,14121:minus:8:0,14122:minus:4:0,14123:minus:67:0",
+  "c8": "14124:minus:53:0,14160:minus:39:0"
+ },
+ "slug": "teich-v08-{k}-s{n}",
+ "prev": "teich-v08-{k}-s{n-1}",
+ "note": "each kernel chained ~3 sessions; push s(n+1) with --prev s(n) after s(n) completes. <=5 Kaggle kernels at once.",
+ "log": [
+  {
+   "date": "2026-11-29",
+   "pushed": [
+    "w0-s2",
+    "c1-s2 (+ c5 queued, deadline 27000)",
+    "c2-s2",
+    "c3-s2",
+    "c4-s2"
+   ],
+   "note": "c5 lives live inside teich-v08-c1-s2: their next session uses --prev teich-v08-c1-s2"
+  },
+  {
+   "date": "2026-11-30",
+   "finding": "session 2 found no checkpoints (Kaggle mounts at /kaggle/input/notebooks/<user>/<slug>/) -> every life restarted from birth; c1-s2 cancelled at 12 h (c5 queued lives lost); no data corrupted",
+   "determinism": "c4 lives 14161/14162 main reached the same schedule point in s1 and s2 on different machines: blobs bit-identical (19959c59..., 2a2aa49e...)",
+   "pushed": {
+    "w0-s3": "prev w0-s2",
+    "c1-s3": "prev c1-s1 + c5 queued (deadline 24000)",
+    "c2-s3": "prev c2-s2",
+    "c3-s3": "prev c3-s2",
+    "c4-s3": "prev c4-s1"
+   },
+   "fix": "campaign/launch_v08.py rewrites the mount path and fails any life that should resume but finds no checkpoint"
+  },
+  {
+   "date": "2026-12-01",
+   "done": {
+    "w0 (rehearsal)": "teich-v08-w0-s3",
+    "c1": "teich-v08-c1-s3"
+   },
+   "pushed": {
+    "c2-s4": "prev c2-s3 + c6 queued 33000",
+    "c3-s4": "prev c3-s3 + c7 queued 33000",
+    "c4-s4": "prev c4-s3",
+    "c5-s2": "prev c1-s3",
+    "c8-s1": "fresh"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "session4": "all 5 kernels COMPLETE, failed=[] everywhere, twist sha 037869de in all; every resuming life resumed (sessions 2-3)",
+   "done": {
+    "c2 (14122,14123 main+noslot)": "teich-v08-c2-s4",
+    "c3 (14124,14160 main+noslot)": "teich-v08-c3-s4",
+    "c4 (14161,14162 main+noslot)": "teich-v08-c4-s4"
+   },
+   "progress_days": {
+    "14163/14164 m+n": "~114-115",
+    "14124/14160 minus": "~115-117",
+    "14200/14201 m+n": "~57-58",
+    "14120-14123 minus": "~62-65"
+   },
+   "speed": "2 lives per kernel ~330 s/day vs 4 lives ~540 s/day -> c6 split in two 2-life kernels",
+   "pushed": {
+    "c5-s3": "prev c5-s2",
+    "c8-s2": "prev c8-s1",
+    "c6-s2a": "14200 m+n, prev c2-s4",
+    "c6-s2b": "14201 m+n, prev c2-s4",
+    "c7-s2": "4 minus lives, prev c3-s4"
+   },
+   "expect": "c5, c8, c6 finish this session; c7 reaches ~day 130 -> one short c7-s3 (prev c7-s2)"
+  },
+  {
+   "date": "2026-12-04",
+   "session5": "all 5 kernels COMPLETE, failed=[], table sha pinned everywhere",
+   "done": {
+    "c5 (14163,14164 m+n)": "teich-v08-c5-s3",
+    "c6 14200 m+n": "teich-v08-c6-s2a",
+    "c6 14201 m+n": "teich-v08-c6-s2b",
+    "c8 (14124:minus:53:0,14160:minus:39:0)": "teich-v08-c8-s2"
+   },
+   "count_done": "26/30",
+   "pushed": {
+    "c7-s3a": "14120:minus:30:0,14121:minus:8:0 prev c7-s2",
+    "c7-s3b": "14122:minus:4:0,14123:minus:67:0 prev c7-s2"
+   },
+   "judge_wave_tooling": "campaign/make_kernel_judge_v08.py + campaign/replay_prefix_v08.py (cut at the 11th wake op; sealed kept by at<=cut; anchored replay_v08 unchanged). Local smoke on UNSCORED rehearsal: 1-day + 3-day replay complete, tamper refused. Gate values not looked at.",
+   "judge_dry": "teich-v08-judge-dry pushed: same wave on the rehearsal triple (plumbing only; only job rc/completion inspected, verdict not read)",
+   "next": "when c7-s3a/b complete: push runs/judge_wave_v08/teich-v08-judge (kernel_sources = 10 final outputs) -> verdict.json, read together with founder"
+  },
+  {
+   "date": "2026-12-05",
+   "c7": "c7-s3a/b COMPLETE (waited ~hours in Kaggle queue 12-04), failed=[], table sha pinned; all 4 minus lives done",
+   "count_done": "30/30",
+   "judge_dry": "teich-v08-judge-dry COMPLETE: failed=[], 1-day replay of 14240 complete, tamper refused, L-SELF suite rc 0, memory rc 0, table_sha_ok, judge rc 0 (verdict NOT read)",
+   "pushed": {
+    "judge": "teich-v08-judge (kernel_sources = 10 final outputs); verdict.json to be opened together with founder"
+   }
+  }
+ ]
+}

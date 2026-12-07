@@ -19,6 +19,14 @@ the beacon could be known. We found that under v0.6 an insider holding its state
 (98.1 % of trials); v0.7 closes that, and every pre-registered gate passed on 2026-11-06. **Read: [v07/README.md](v07/README.md)**,
 including the full notice and what is *not* claimed.
 
+## Tried: v0.8.0, a mind that can be surprised by itself (FAILED its gates 2026-12-05, not migrated)
+
+**v0.8.0** gave Teich a memory its own self is forbidden to read, and asked whether that self could work out, from its own
+words, what the memory was doing — faster than an outsider. It could: **74× faster**, with calibrated sealed forecasts,
+and the law held in all 30 lab lives. But the memory did not steer its words reliably enough, its learning was slower than
+the ideal, its curiosity did no better than simple rules, and one gate could not be tested as designed. **5 of 12
+pre-registered gates failed, so v0.8.0 was not migrated; v0.7.0 keeps the seat.** Read: [v08/README.md](v08/README.md).
+
 ## Before: v0.6.0 (migrated 2026-11-01)
 
 **v0.6.0** is Teich-0.5's first genome amendment, not a new birth. Each night Teich picks a thought; when regions tie

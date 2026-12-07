@@ -1,0 +1,3 @@
+T-a max |int - float| = 2.93 units (1 unit = 1e-4)
+T-b pointer checks: 273 / 273 on the right word, all dial levels tested
+ALL OK

@@ -1,0 +1,2362 @@
+{
+ "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+ "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "clusters": [
+  {
+   "j": 0,
+   "label": [
+    "chocolate",
+    "milk",
+    "cheese"
+   ],
+   "order": [
+    "oil",
+    "butter",
+    "sugar",
+    "candy",
+    "chocolate",
+    "milk",
+    "cheese",
+    "bacon",
+    "soup"
+   ],
+   "path_score": 4.622885389294925,
+   "vocab_order_score": 3.8971347175637465,
+   "n": 9
+  },
+  {
+   "j": 1,
+   "label": [
+    "cereal",
+    "wheat",
+    "bread"
+   ],
+   "order": [
+    "cucumber",
+    "fruit",
+    "potato",
+    "cabbage",
+    "popcorn",
+    "cereal",
+    "rice",
+    "wheat",
+    "flour",
+    "bread",
+    "sandwich",
+    "grocery"
+   ],
+   "path_score": 6.4097280587934,
+   "vocab_order_score": 4.599622069128834,
+   "n": 12
+  },
+  {
+   "j": 2,
+   "label": [
+    "meal",
+    "food",
+    "dinner"
+   ],
+   "order": [
+    "breakfast",
+    "lunch",
+    "meal",
+    "dinner",
+    "supper",
+    "bowl",
+    "salad",
+    "diet",
+    "eat",
+    "food",
+    "meat",
+    "beef",
+    "steak",
+    "seafood",
+    "lobster"
+   ],
+   "path_score": 9.56107779187497,
+   "vocab_order_score": 7.089020474310731,
+   "n": 15
+  },
+  {
+   "j": 3,
+   "label": [
+    "alcohol",
+    "liquor",
+    "beverage"
+   ],
+   "order": [
+    "bottle",
+    "champagne",
+    "wine",
+    "vodka",
+    "alcohol",
+    "liquor",
+    "beer",
+    "drink",
+    "beverage",
+    "cocktail",
+    "whiskey",
+    "brandy"
+   ],
+   "path_score": 7.724720064561712,
+   "vocab_order_score": 6.91455182192984,
+   "n": 12
+  },
+  {
+   "j": 4,
+   "label": [
+    "cigarette",
+    "charcoal",
+    "tobacco"
+   ],
+   "order": [
+    "appliance",
+    "kitchen",
+    "stove",
+    "pot",
+    "marijuana",
+    "drug",
+    "tobacco",
+    "cigarette",
+    "cigar",
+    "charcoal",
+    "coal",
+    "carbon",
+    "aluminum",
+    "metal",
+    "iron"
+   ],
+   "path_score": 9.096771620629822,
+   "vocab_order_score": 6.036299123606039,
+   "n": 15
+  },
+  {
+   "j": 5,
+   "label": [
+    "liquid",
+    "water",
+    "bubble"
+   ],
+   "order": [
+    "fertility",
+    "seed",
+    "egg",
+    "pie",
+    "bubble",
+    "balloon",
+    "helium",
+    "substance",
+    "liquid",
+    "water",
+    "juice",
+    "vitamin",
+    "salt",
+    "hypertension"
+   ],
+   "path_score": 6.612975796950727,
+   "vocab_order_score": 4.768896323997389,
+   "n": 14
+  },
+  {
+   "j": 6,
+   "label": [
+    "tea",
+    "spoon",
+    "cup"
+   ],
+   "order": [
+    "herb",
+    "gin",
+    "cup",
+    "coffee",
+    "tea",
+    "spoon",
+    "straw",
+    "tin"
+   ],
+   "path_score": 3.7184586896834726,
+   "vocab_order_score": 3.2509430220211692,
+   "n": 8
+  },
+  {
+   "j": 7,
+   "label": [
+    "jar",
+    "lemon",
+    "mustard"
+   ],
+   "order": [
+    "bean",
+    "jar",
+    "bee",
+    "honey",
+    "lemon",
+    "mustard",
+    "sauce",
+    "vinegar",
+    "soap"
+   ],
+   "path_score": 4.032982517631772,
+   "vocab_order_score": 3.7063282554193018,
+   "n": 9
+  },
+  {
+   "j": 8,
+   "label": [
+    "animal",
+    "dog",
+    "pet"
+   ],
+   "order": [
+    "hound",
+    "feline",
+    "cat",
+    "pet",
+    "dog",
+    "animal",
+    "mammal",
+    "fauna",
+    "organism",
+    "insect",
+    "prey",
+    "carnivore",
+    "tiger",
+    "lion",
+    "jaguar"
+   ],
+   "path_score": 9.029107195543942,
+   "vocab_order_score": 6.7927087473000425,
+   "n": 15
+  },
+  {
+   "j": 9,
+   "label": [
+    "rooster",
+    "chicken",
+    "bird"
+   ],
+   "order": [
+    "arrow",
+    "cock",
+    "rooster",
+    "hen",
+    "chicken",
+    "bird",
+    "rabbit",
+    "rat",
+    "mouse"
+   ],
+   "path_score": 4.873543256579867,
+   "vocab_order_score": 4.110028931089382,
+   "n": 9
+  },
+  {
+   "j": 10,
+   "label": [
+    "horse",
+    "cattle",
+    "cow"
+   ],
+   "order": [
+    "buck",
+    "bull",
+    "goat",
+    "lamb",
+    "sheep",
+    "cattle",
+    "cow",
+    "calf",
+    "horse",
+    "mare",
+    "colt"
+   ],
+   "path_score": 6.300114811578856,
+   "vocab_order_score": 4.309589179000468,
+   "n": 11
+  },
+  {
+   "j": 11,
+   "label": [
+    "fashion",
+    "style",
+    "elegance"
+   ],
+   "order": [
+    "costume",
+    "fashion",
+    "style",
+    "beauty",
+    "elegance",
+    "decoration"
+   ],
+   "path_score": 2.9977778862225675,
+   "vocab_order_score": 2.5988080078762796,
+   "n": 6
+  },
+  {
+   "j": 12,
+   "label": [
+    "fabric",
+    "cloth",
+    "clothes"
+   ],
+   "order": [
+    "curtain",
+    "linen",
+    "blanket",
+    "cotton",
+    "polyester",
+    "fabric",
+    "cloth",
+    "clothes",
+    "sweater",
+    "jacket",
+    "coat",
+    "fur"
+   ],
+   "path_score": 7.140372109457982,
+   "vocab_order_score": 5.460061951691431,
+   "n": 12
+  },
+  {
+   "j": 13,
+   "label": [
+    "mouth",
+    "teeth",
+    "tooth"
+   ],
+   "order": [
+    "brow",
+    "smile",
+    "cheek",
+    "lip",
+    "nose",
+    "ear",
+    "neck",
+    "throat",
+    "tongue",
+    "mouth",
+    "jaw",
+    "teeth",
+    "tooth",
+    "dentist",
+    "orthodontist"
+   ],
+   "path_score": 8.962797597521016,
+   "vocab_order_score": 6.421732199190742,
+   "n": 15
+  },
+  {
+   "j": 14,
+   "label": [
+    "finger",
+    "toe",
+    "wrist"
+   ],
+   "order": [
+    "palm",
+    "glove",
+    "hand",
+    "thumb",
+    "finger",
+    "nail",
+    "toe",
+    "foot",
+    "ankle",
+    "knee",
+    "leg",
+    "limb",
+    "wrist",
+    "arm",
+    "elbow",
+    "shoulder"
+   ],
+   "path_score": 10.008416952448275,
+   "vocab_order_score": 7.583480241632752,
+   "n": 16
+  },
+  {
+   "j": 15,
+   "label": [
+    "belly",
+    "stomach",
+    "waist"
+   ],
+   "order": [
+    "gut",
+    "stomach",
+    "abdomen",
+    "belly",
+    "waist",
+    "belt",
+    "bag",
+    "purse"
+   ],
+   "path_score": 4.80817239449045,
+   "vocab_order_score": 2.9906125879764214,
+   "n": 8
+  },
+  {
+   "j": 16,
+   "label": [
+    "bone",
+    "marrow",
+    "spine"
+   ],
+   "order": [
+    "blood",
+    "marrow",
+    "bone",
+    "spine",
+    "hip"
+   ],
+   "path_score": 2.2730979472207,
+   "vocab_order_score": 1.8452137863662037,
+   "n": 5
+  },
+  {
+   "j": 17,
+   "label": [
+    "body",
+    "organ",
+    "flesh"
+   ],
+   "order": [
+    "boxing",
+    "lung",
+    "chest",
+    "heart",
+    "flesh",
+    "skin",
+    "body",
+    "muscle",
+    "anatomy",
+    "organ",
+    "liver",
+    "kidney"
+   ],
+   "path_score": 6.40804730343093,
+   "vocab_order_score": 5.121214910899262,
+   "n": 12
+  },
+  {
+   "j": 18,
+   "label": [
+    "illness",
+    "disease",
+    "sickness"
+   ],
+   "order": [
+    "asylum",
+    "hospital",
+    "clinic",
+    "infection",
+    "fever",
+    "flu",
+    "sickness",
+    "illness",
+    "disease",
+    "health",
+    "cancer",
+    "surgery",
+    "treatment",
+    "recovery",
+    "disability"
+   ],
+   "path_score": 8.490037058781496,
+   "vocab_order_score": 6.053054220255312,
+   "n": 15
+  },
+  {
+   "j": 19,
+   "label": [
+    "chaos",
+    "mud",
+    "noise"
+   ],
+   "order": [
+    "dirt",
+    "mud",
+    "rattle",
+    "noise",
+    "chaos",
+    "anarchy",
+    "mob",
+    "hysteria"
+   ],
+   "path_score": 3.8243203315079795,
+   "vocab_order_score": 3.03681063356043,
+   "n": 8
+  },
+  {
+   "j": 20,
+   "label": [
+    "danger",
+    "disaster",
+    "crisis"
+   ],
+   "order": [
+    "adversary",
+    "threat",
+    "terror",
+    "anxiety",
+    "fear",
+    "safety",
+    "danger",
+    "harm",
+    "accident",
+    "emergency",
+    "crisis",
+    "disaster",
+    "catastrophe",
+    "tragedy"
+   ],
+   "path_score": 8.25285095959233,
+   "vocab_order_score": 5.687677643330261,
+   "n": 14
+  },
+  {
+   "j": 21,
+   "label": [
+    "misery",
+    "sorrow",
+    "happiness"
+   ],
+   "order": [
+    "sex",
+    "mood",
+    "depression",
+    "despair",
+    "sorrow",
+    "grief",
+    "tear",
+    "pain",
+    "agony",
+    "misery",
+    "happiness",
+    "peace",
+    "comfort",
+    "soul",
+    "spirit"
+   ],
+   "path_score": 8.347431178324479,
+   "vocab_order_score": 6.494718424077899,
+   "n": 15
+  },
+  {
+   "j": 22,
+   "label": [
+    "hostility",
+    "emotion",
+    "anger"
+   ],
+   "order": [
+    "frustration",
+    "emotion",
+    "anger",
+    "temper",
+    "aggression",
+    "hostility",
+    "criticism",
+    "critic",
+    "psychiatry",
+    "freud",
+    "psychology",
+    "racism",
+    "prejudice",
+    "bias",
+    "impartiality"
+   ],
+   "path_score": 8.270944203036253,
+   "vocab_order_score": 6.342474459668178,
+   "n": 15
+  },
+  {
+   "j": 23,
+   "label": [
+    "perception",
+    "cognition",
+    "belief"
+   ],
+   "order": [
+    "awareness",
+    "ignorance",
+    "reality",
+    "credibility",
+    "belief",
+    "observation",
+    "discovery",
+    "recognition",
+    "perception",
+    "cognition",
+    "concept",
+    "theory",
+    "intuition"
+   ],
+   "path_score": 6.459655694070438,
+   "vocab_order_score": 4.485823507466829,
+   "n": 13
+  },
+  {
+   "j": 24,
+   "label": [
+    "insight",
+    "brain",
+    "logic"
+   ],
+   "order": [
+    "nerve",
+    "brain",
+    "mind",
+    "insight",
+    "wisdom",
+    "intelligence",
+    "smart",
+    "stupid",
+    "opinion",
+    "choice",
+    "confusion",
+    "logic",
+    "sense",
+    "reason"
+   ],
+   "path_score": 7.0610005574864045,
+   "vocab_order_score": 5.593742731298934,
+   "n": 14
+  },
+  {
+   "j": 25,
+   "label": [
+    "proximity",
+    "absence",
+    "possession"
+   ],
+   "order": [
+    "criterion",
+    "condition",
+    "equality",
+    "similarity",
+    "proximity",
+    "recess",
+    "depth",
+    "possession",
+    "property",
+    "preservation",
+    "presence",
+    "absence",
+    "isolation"
+   ],
+   "path_score": 5.684442419568003,
+   "vocab_order_score": 4.231105215190227,
+   "n": 13
+  },
+  {
+   "j": 26,
+   "label": [
+    "ability",
+    "skill",
+    "capability"
+   ],
+   "order": [
+    "capability",
+    "ability",
+    "strength",
+    "skill",
+    "competence",
+    "confidence"
+   ],
+   "path_score": 3.161804648301152,
+   "vocab_order_score": 2.895098385644205,
+   "n": 6
+  },
+  {
+   "j": 27,
+   "label": [
+    "attitude",
+    "manner",
+    "self"
+   ],
+   "order": [
+    "discipline",
+    "morality",
+    "attitude",
+    "self",
+    "type",
+    "kind",
+    "manner"
+   ],
+   "path_score": 2.764287511398465,
+   "vocab_order_score": 2.018695399064495,
+   "n": 7
+  },
+  {
+   "j": 28,
+   "label": [
+    "action",
+    "activity",
+    "attention"
+   ],
+   "order": [
+    "plan",
+    "planning",
+    "movement",
+    "activity",
+    "action",
+    "passion",
+    "effort",
+    "importance",
+    "attention",
+    "focus",
+    "practice",
+    "preparation"
+   ],
+   "path_score": 5.628284433231145,
+   "vocab_order_score": 4.624693465587881,
+   "n": 12
+  },
+  {
+   "j": 29,
+   "label": [
+    "murder",
+    "justice",
+    "verdict"
+   ],
+   "order": [
+    "manslaughter",
+    "death",
+    "murder",
+    "justice",
+    "verdict",
+    "trial",
+    "precedent",
+    "circumstance",
+    "situation"
+   ],
+   "path_score": 4.568244108342138,
+   "vocab_order_score": 3.485345756454203,
+   "n": 9
+  },
+  {
+   "j": 30,
+   "label": [
+    "law",
+    "lawyer",
+    "crime"
+   ],
+   "order": [
+    "insurance",
+    "liability",
+    "attorney",
+    "lawyer",
+    "law",
+    "crime",
+    "theft",
+    "fraud",
+    "laundering"
+   ],
+   "path_score": 5.059754480625598,
+   "vocab_order_score": 3.673731969428662,
+   "n": 9
+  },
+  {
+   "j": 31,
+   "label": [
+    "book",
+    "literature",
+    "reader"
+   ],
+   "order": [
+    "archive",
+    "library",
+    "recommendation",
+    "book",
+    "chapter",
+    "bible",
+    "fiction",
+    "literature",
+    "author",
+    "writer",
+    "reader",
+    "viewer",
+    "stream"
+   ],
+   "path_score": 6.6487865083780555,
+   "vocab_order_score": 4.982243042657384,
+   "n": 13
+  },
+  {
+   "j": 32,
+   "label": [
+    "communication",
+    "media",
+    "television"
+   ],
+   "order": [
+    "gossip",
+    "conversation",
+    "communication",
+    "language",
+    "culture",
+    "history",
+    "information",
+    "media",
+    "television",
+    "radio"
+   ],
+   "path_score": 4.950989223732216,
+   "vocab_order_score": 4.282854976239565,
+   "n": 10
+  },
+  {
+   "j": 33,
+   "label": [
+    "film",
+    "movie",
+    "image"
+   ],
+   "order": [
+    "discussion",
+    "topic",
+    "essay",
+    "paragraph",
+    "example",
+    "image",
+    "video",
+    "movie",
+    "film",
+    "interview",
+    "impression",
+    "experience"
+   ],
+   "path_score": 6.019419647437663,
+   "vocab_order_score": 4.428716065327621,
+   "n": 12
+  },
+  {
+   "j": 34,
+   "label": [
+    "evidence",
+    "news",
+    "report"
+   ],
+   "order": [
+    "fact",
+    "report",
+    "investigation",
+    "evidence",
+    "proof",
+    "conclusion",
+    "article",
+    "news",
+    "newspaper",
+    "journal"
+   ],
+   "path_score": 5.01883406403921,
+   "vocab_order_score": 3.951442636970028,
+   "n": 10
+  },
+  {
+   "j": 35,
+   "label": [
+    "marriage",
+    "wife",
+    "husband"
+   ],
+   "order": [
+    "groom",
+    "maid",
+    "bride",
+    "wife",
+    "husband",
+    "marriage",
+    "engagement",
+    "couple",
+    "partner",
+    "lover",
+    "love"
+   ],
+   "path_score": 6.364143054340285,
+   "vocab_order_score": 4.70632516709416,
+   "n": 11
+  },
+  {
+   "j": 36,
+   "label": [
+    "kid",
+    "child",
+    "baby"
+   ],
+   "order": [
+    "adult",
+    "age",
+    "children",
+    "child",
+    "kid",
+    "boy",
+    "son",
+    "baby",
+    "crib"
+   ],
+   "path_score": 4.987845906446908,
+   "vocab_order_score": 4.287923997312316,
+   "n": 9
+  },
+  {
+   "j": 37,
+   "label": [
+    "parent",
+    "dad",
+    "father"
+   ],
+   "order": [
+    "cousin",
+    "nephew",
+    "uncle",
+    "aunt",
+    "mother",
+    "dad",
+    "father",
+    "parent",
+    "daughter"
+   ],
+   "path_score": 5.830239444836897,
+   "vocab_order_score": 4.586515765645478,
+   "n": 9
+  },
+  {
+   "j": 38,
+   "label": [
+    "guy",
+    "man",
+    "brother"
+   ],
+   "order": [
+    "buddy",
+    "friend",
+    "brother",
+    "guy",
+    "gentleman",
+    "men",
+    "man",
+    "lad"
+   ],
+   "path_score": 4.270486191946217,
+   "vocab_order_score": 3.768668600397894,
+   "n": 8
+  },
+  {
+   "j": 39,
+   "label": [
+    "chance",
+    "way",
+    "winner"
+   ],
+   "order": [
+    "luck",
+    "chance",
+    "possibility",
+    "might",
+    "course",
+    "second",
+    "winner",
+    "hero",
+    "story",
+    "god",
+    "holy",
+    "shame",
+    "fuck",
+    "right",
+    "way"
+   ],
+   "path_score": 6.74946903159716,
+   "vocab_order_score": 5.229697401594827,
+   "n": 15
+  },
+  {
+   "j": 40,
+   "label": [
+    "defeat",
+    "battle",
+    "defeating"
+   ],
+   "order": [
+    "argument",
+    "quarrel",
+    "fighting",
+    "war",
+    "battle",
+    "victory",
+    "defeat",
+    "defeating",
+    "destruction",
+    "loss"
+   ],
+   "path_score": 6.178387789378424,
+   "vocab_order_score": 4.74762505983458,
+   "n": 10
+  },
+  {
+   "j": 41,
+   "label": [
+    "problem",
+    "attempt",
+    "difficulty"
+   ],
+   "order": [
+    "change",
+    "issue",
+    "problem",
+    "difficulty",
+    "challenge",
+    "project",
+    "idea",
+    "approach",
+    "attempt",
+    "start",
+    "helper"
+   ],
+   "path_score": 5.4244420756416165,
+   "vocab_order_score": 4.41611515467102,
+   "n": 11
+  },
+  {
+   "j": 42,
+   "label": [
+    "abuse",
+    "violation",
+    "victim"
+   ],
+   "order": [
+    "block",
+    "denial",
+    "abuse",
+    "violation",
+    "victim",
+    "root",
+    "suds"
+   ],
+   "path_score": 2.8255998182147852,
+   "vocab_order_score": 2.3934793127111176,
+   "n": 7
+  },
+  {
+   "j": 43,
+   "label": [
+    "term",
+    "dictionary",
+    "word"
+   ],
+   "order": [
+    "definition",
+    "term",
+    "dictionary",
+    "word"
+   ],
+   "path_score": 1.7849954446195326,
+   "vocab_order_score": 1.7155900827411041,
+   "n": 4
+  },
+  {
+   "j": 44,
+   "label": [
+    "letter",
+    "sign",
+    "motto"
+   ],
+   "order": [
+    "gain",
+    "conquest",
+    "territory",
+    "capital",
+    "prestige",
+    "prominence",
+    "phrase",
+    "motto",
+    "symbol",
+    "sign",
+    "letter",
+    "clue",
+    "secret",
+    "announcement",
+    "warning"
+   ],
+   "path_score": 6.337222240695745,
+   "vocab_order_score": 4.703430176590095,
+   "n": 15
+  },
+  {
+   "j": 45,
+   "label": [
+    "game",
+    "life",
+    "celebration"
+   ],
+   "order": [
+    "ceremony",
+    "celebration",
+    "parade",
+    "pride",
+    "joy",
+    "fun",
+    "game",
+    "goal",
+    "task",
+    "job",
+    "life",
+    "live"
+   ],
+   "path_score": 6.070751316830913,
+   "vocab_order_score": 5.029429173969334,
+   "n": 12
+  },
+  {
+   "j": 46,
+   "label": [
+    "year",
+    "month",
+    "august"
+   ],
+   "order": [
+    "era",
+    "century",
+    "decade",
+    "year",
+    "season",
+    "summer",
+    "august",
+    "month",
+    "date",
+    "birthday",
+    "day",
+    "wednesday",
+    "week",
+    "weekend"
+   ],
+   "path_score": 8.039745461536553,
+   "vocab_order_score": 6.178787855463555,
+   "n": 14
+  },
+  {
+   "j": 47,
+   "label": [
+    "sunset",
+    "evening",
+    "sunrise"
+   ],
+   "order": [
+    "dawn",
+    "sunrise",
+    "sun",
+    "sunshine",
+    "sunset",
+    "dusk",
+    "night",
+    "evening",
+    "morning",
+    "noon",
+    "midday"
+   ],
+   "path_score": 7.242539796297844,
+   "vocab_order_score": 6.047172664849151,
+   "n": 11
+  },
+  {
+   "j": 48,
+   "label": [
+    "rain",
+    "storm",
+    "fog"
+   ],
+   "order": [
+    "ice",
+    "snow",
+    "winter",
+    "weather",
+    "rain",
+    "drought",
+    "hurricane",
+    "storm",
+    "thunderstorm",
+    "fog",
+    "haze",
+    "mist",
+    "air",
+    "atmosphere",
+    "sky"
+   ],
+   "path_score": 8.658014587454224,
+   "vocab_order_score": 6.754402872178201,
+   "n": 15
+  },
+  {
+   "j": 49,
+   "label": [
+    "sofa",
+    "couch",
+    "furniture"
+   ],
+   "order": [
+    "chair",
+    "furniture",
+    "sofa",
+    "couch"
+   ],
+   "path_score": 2.2582473237479683,
+   "vocab_order_score": 2.0829034013248866,
+   "n": 4
+  },
+  {
+   "j": 50,
+   "label": [
+    "floor",
+    "elevator",
+    "tower"
+   ],
+   "order": [
+    "carpet",
+    "floor",
+    "ceiling",
+    "roof",
+    "tower",
+    "elevator",
+    "crane"
+   ],
+   "path_score": 3.219891978529322,
+   "vocab_order_score": 2.4918821338374504,
+   "n": 7
+  },
+  {
+   "j": 51,
+   "label": [
+    "hallway",
+    "doorway",
+    "corridor"
+   ],
+   "order": [
+    "door",
+    "doorway",
+    "hallway",
+    "corridor",
+    "alley",
+    "closet",
+    "cellar",
+    "brick",
+    "wall",
+    "hall",
+    "madhouse"
+   ],
+   "path_score": 5.820066236522654,
+   "vocab_order_score": 4.7689740539519345,
+   "n": 11
+  },
+  {
+   "j": 52,
+   "label": [
+    "cemetery",
+    "graveyard",
+    "burial"
+   ],
+   "order": [
+    "burial",
+    "cemetery",
+    "graveyard"
+   ],
+   "path_score": 1.6323775935166034,
+   "vocab_order_score": 1.6323775935166034,
+   "n": 3
+  },
+  {
+   "j": 53,
+   "label": [
+    "camp",
+    "shelter",
+    "cabin"
+   ],
+   "order": [
+    "barn",
+    "zoo",
+    "cage",
+    "slave",
+    "cabin",
+    "camp",
+    "shelter",
+    "volunteer"
+   ],
+   "path_score": 3.655452226374398,
+   "vocab_order_score": 2.9631683692791206,
+   "n": 8
+  },
+  {
+   "j": 54,
+   "label": [
+    "bath",
+    "bathroom",
+    "shower"
+   ],
+   "order": [
+    "bathroom",
+    "bath",
+    "shower"
+   ],
+   "path_score": 1.463925869251379,
+   "vocab_order_score": 1.4238726957357577,
+   "n": 3
+  },
+  {
+   "j": 55,
+   "label": [
+    "bedroom",
+    "hotel",
+    "room"
+   ],
+   "order": [
+    "hut",
+    "cottage",
+    "island",
+    "place",
+    "room",
+    "bedroom",
+    "bed",
+    "home",
+    "house",
+    "apartment",
+    "accommodation",
+    "hotel",
+    "motel",
+    "inn"
+   ],
+   "path_score": 8.484166412329492,
+   "vocab_order_score": 6.174660492306713,
+   "n": 14
+  },
+  {
+   "j": 56,
+   "label": [
+    "country",
+    "israel",
+    "region"
+   ],
+   "order": [
+    "jerusalem",
+    "palestinian",
+    "israel",
+    "turkey",
+    "mexico",
+    "brazil",
+    "country",
+    "nation",
+    "state",
+    "south",
+    "north",
+    "west",
+    "region",
+    "area",
+    "zone"
+   ],
+   "path_score": 8.668615729478002,
+   "vocab_order_score": 6.363051197546424,
+   "n": 15
+  },
+  {
+   "j": 57,
+   "label": [
+    "ocean",
+    "sea",
+    "shore"
+   ],
+   "order": [
+    "flood",
+    "river",
+    "lake",
+    "beach",
+    "coast",
+    "shore",
+    "seashore",
+    "sea",
+    "ocean",
+    "reef",
+    "swamp"
+   ],
+   "path_score": 6.6718730026329816,
+   "vocab_order_score": 5.621512654409415,
+   "n": 11
+  },
+  {
+   "j": 58,
+   "label": [
+    "forest",
+    "woodland",
+    "landscape"
+   ],
+   "order": [
+    "hike",
+    "mountain",
+    "hill",
+    "valley",
+    "canyon",
+    "landscape",
+    "garden",
+    "grass",
+    "yard",
+    "woodland",
+    "forest",
+    "tree",
+    "timber",
+    "wood",
+    "oak"
+   ],
+   "path_score": 8.612549682509647,
+   "vocab_order_score": 6.267048441524358,
+   "n": 15
+  },
+  {
+   "j": 59,
+   "label": [
+    "ballad",
+    "melody",
+    "hymn"
+   ],
+   "order": [
+    "choir",
+    "hymn",
+    "ballad",
+    "melody",
+    "song",
+    "singer"
+   ],
+   "path_score": 3.1451539651606595,
+   "vocab_order_score": 2.8183141034110557,
+   "n": 6
+  },
+  {
+   "j": 60,
+   "label": [
+    "music",
+    "orchestra",
+    "band"
+   ],
+   "order": [
+    "composer",
+    "orchestra",
+    "violin",
+    "instrument",
+    "guitar",
+    "music",
+    "rock",
+    "jazz",
+    "rhythm",
+    "drum",
+    "band",
+    "concert",
+    "theater",
+    "opera"
+   ],
+   "path_score": 7.541990612342266,
+   "vocab_order_score": 5.740685608007034,
+   "n": 14
+  },
+  {
+   "j": 61,
+   "label": [
+    "worker",
+    "profession",
+    "employee"
+   ],
+   "order": [
+    "employer",
+    "employee",
+    "worker",
+    "profession",
+    "physician",
+    "doctor",
+    "nurse"
+   ],
+   "path_score": 4.30475956793554,
+   "vocab_order_score": 3.3895937644447147,
+   "n": 7
+  },
+  {
+   "j": 62,
+   "label": [
+    "sheriff",
+    "jail",
+    "fbi"
+   ],
+   "order": [
+    "american",
+    "citizen",
+    "cop",
+    "sheriff",
+    "fbi",
+    "jail",
+    "inmate"
+   ],
+   "path_score": 3.3506490156760984,
+   "vocab_order_score": 3.032925528096867,
+   "n": 7
+  },
+  {
+   "j": 63,
+   "label": [
+    "administration",
+    "president",
+    "manager"
+   ],
+   "order": [
+    "bush",
+    "president",
+    "secretary",
+    "manager",
+    "management",
+    "administration",
+    "government",
+    "office"
+   ],
+   "path_score": 4.560066812287467,
+   "vocab_order_score": 3.885566255701462,
+   "n": 8
+  },
+  {
+   "j": 64,
+   "label": [
+    "governor",
+    "politician",
+    "leader"
+   ],
+   "order": [
+    "colonel",
+    "captain",
+    "leader",
+    "chief",
+    "mayor",
+    "governor",
+    "politician",
+    "candidate",
+    "senate"
+   ],
+   "path_score": 4.8143681997808185,
+   "vocab_order_score": 4.160449805991203,
+   "n": 9
+  },
+  {
+   "j": 65,
+   "label": [
+    "bishop",
+    "archbishop",
+    "church"
+   ],
+   "order": [
+    "cathedral",
+    "chapel",
+    "church",
+    "ministry",
+    "minister",
+    "archbishop",
+    "bishop",
+    "priest",
+    "monk",
+    "rabbi"
+   ],
+   "path_score": 5.589440648420753,
+   "vocab_order_score": 5.1457036252247805,
+   "n": 10
+  },
+  {
+   "j": 66,
+   "label": [
+    "prince",
+    "jewel",
+    "princess"
+   ],
+   "order": [
+    "gem",
+    "jewel",
+    "diamond",
+    "pearl",
+    "princess",
+    "prince",
+    "king",
+    "queen"
+   ],
+   "path_score": 4.4220300040936165,
+   "vocab_order_score": 3.5721391339268838,
+   "n": 8
+  },
+  {
+   "j": 67,
+   "label": [
+    "devil",
+    "demon",
+    "magician"
+   ],
+   "order": [
+    "beast",
+    "monster",
+    "demon",
+    "devil",
+    "wizard",
+    "magician",
+    "illusion",
+    "trick",
+    "scheme",
+    "fantasy",
+    "quest"
+   ],
+   "path_score": 5.361335146579376,
+   "vocab_order_score": 4.257990380127966,
+   "n": 11
+  },
+  {
+   "j": 68,
+   "label": [
+    "star",
+    "rook",
+    "fox"
+   ],
+   "order": [
+    "cell",
+    "maple",
+    "rook",
+    "hawk",
+    "fox",
+    "star",
+    "constellation",
+    "astronomer",
+    "ray",
+    "moss",
+    "sentry"
+   ],
+   "path_score": 4.326694919484205,
+   "vocab_order_score": 2.981267960974272,
+   "n": 11
+  },
+  {
+   "j": 69,
+   "label": [
+    "ledge",
+    "cliff",
+    "cradle"
+   ],
+   "order": [
+    "guardian",
+    "companion",
+    "cradle",
+    "cliff",
+    "ledge",
+    "anchor",
+    "target",
+    "stud",
+    "rod",
+    "jackson",
+    "bell",
+    "booth",
+    "bench",
+    "row",
+    "record"
+   ],
+   "path_score": 6.394289107130422,
+   "vocab_order_score": 4.865721265972727,
+   "n": 15
+  },
+  {
+   "j": 70,
+   "label": [
+    "actress",
+    "woman",
+    "lady"
+   ],
+   "order": [
+    "fame",
+    "biography",
+    "actress",
+    "actor",
+    "person",
+    "woman",
+    "lady",
+    "girl",
+    "gender"
+   ],
+   "path_score": 4.803172602853498,
+   "vocab_order_score": 4.375771829576125,
+   "n": 9
+  },
+  {
+   "j": 71,
+   "label": [
+    "flower",
+    "heroine",
+    "violet"
+   ],
+   "order": [
+    "confession",
+    "sinner",
+    "saint",
+    "virtuoso",
+    "violet",
+    "flower",
+    "heroine",
+    "maradona",
+    "arafat",
+    "antecedent",
+    "ant",
+    "ox",
+    "opec"
+   ],
+   "path_score": 4.760604876301585,
+   "vocab_order_score": 3.8749139691957253,
+   "n": 13
+  },
+  {
+   "j": 72,
+   "label": [
+    "soldier",
+    "army",
+    "troops"
+   ],
+   "order": [
+    "deployment",
+    "troops",
+    "army",
+    "soldier",
+    "warrior",
+    "legion",
+    "valor",
+    "medal",
+    "triumph",
+    "victor"
+   ],
+   "path_score": 4.980860967766872,
+   "vocab_order_score": 3.4898051866691087,
+   "n": 10
+  },
+  {
+   "j": 73,
+   "label": [
+    "sailor",
+    "navy",
+    "boat"
+   ],
+   "order": [
+    "japanese",
+    "yen",
+    "sailor",
+    "navy",
+    "personnel",
+    "crew",
+    "boat",
+    "vessel"
+   ],
+   "path_score": 4.176855995890761,
+   "vocab_order_score": 2.788531032986648,
+   "n": 8
+  },
+  {
+   "j": 74,
+   "label": [
+    "cardboard",
+    "memorabilia",
+    "card"
+   ],
+   "order": [
+    "exhibit",
+    "museum",
+    "memorabilia",
+    "collection",
+    "listing",
+    "category",
+    "drawer",
+    "deck",
+    "card",
+    "board",
+    "box",
+    "container",
+    "cardboard",
+    "paper"
+   ],
+   "path_score": 6.996196893604203,
+   "vocab_order_score": 5.399046063162554,
+   "n": 14
+  },
+  {
+   "j": 75,
+   "label": [
+    "club",
+    "group",
+    "team"
+   ],
+   "order": [
+    "bar",
+    "club",
+    "squad",
+    "team",
+    "group",
+    "association",
+    "entity",
+    "institution",
+    "fraternity",
+    "society",
+    "family",
+    "party",
+    "guest"
+   ],
+   "path_score": 6.444401009982755,
+   "vocab_order_score": 4.472449499642332,
+   "n": 13
+  },
+  {
+   "j": 76,
+   "label": [
+    "arrangement",
+    "order",
+    "ticket"
+   ],
+   "order": [
+    "admission",
+    "ticket",
+    "agreement",
+    "pact",
+    "pair",
+    "combination",
+    "arrangement",
+    "order",
+    "aisle",
+    "reservation",
+    "appointment",
+    "calendar"
+   ],
+   "path_score": 5.418442495646671,
+   "vocab_order_score": 3.7770750375684665,
+   "n": 12
+  },
+  {
+   "j": 77,
+   "label": [
+    "student",
+    "classroom",
+    "teacher"
+   ],
+   "order": [
+    "lesson",
+    "instructor",
+    "professor",
+    "teacher",
+    "classroom",
+    "class",
+    "assignment",
+    "grade",
+    "student",
+    "school",
+    "college",
+    "harvard",
+    "yale"
+   ],
+   "path_score": 7.559952368536234,
+   "vocab_order_score": 5.97809966445701,
+   "n": 13
+  },
+  {
+   "j": 78,
+   "label": [
+    "championship",
+    "tournament",
+    "basketball"
+   ],
+   "order": [
+    "match",
+    "opponent",
+    "champion",
+    "championship",
+    "tournament",
+    "competition",
+    "soccer",
+    "football",
+    "baseball",
+    "ball",
+    "basketball",
+    "tennis",
+    "racket"
+   ],
+   "path_score": 8.058952668067501,
+   "vocab_order_score": 6.6757745439576714,
+   "n": 13
+  },
+  {
+   "j": 79,
+   "label": [
+    "income",
+    "wealth",
+    "earning"
+   ],
+   "order": [
+    "poverty",
+    "wealth",
+    "luxury",
+    "profit",
+    "earning",
+    "salary",
+    "income",
+    "tax"
+   ],
+   "path_score": 4.067536577457705,
+   "vocab_order_score": 3.0076788418641516,
+   "n": 8
+  },
+  {
+   "j": 80,
+   "label": [
+    "cash",
+    "bank",
+    "currency"
+   ],
+   "order": [
+    "credit",
+    "payment",
+    "currency",
+    "dollar",
+    "money",
+    "cash",
+    "banker",
+    "bank",
+    "deposit",
+    "interest",
+    "investor",
+    "market",
+    "trading",
+    "stock",
+    "dividend"
+   ],
+   "path_score": 8.891279021420885,
+   "vocab_order_score": 7.019962348054987,
+   "n": 15
+  },
+  {
+   "j": 81,
+   "label": [
+    "calculation",
+    "computation",
+    "formula"
+   ],
+   "order": [
+    "arithmetic",
+    "computation",
+    "calculation",
+    "formula",
+    "equation"
+   ],
+   "path_score": 2.670398256079105,
+   "vocab_order_score": 2.4053522322674947,
+   "n": 5
+  },
+  {
+   "j": 82,
+   "label": [
+    "number",
+    "hundred",
+    "bunch"
+   ],
+   "order": [
+    "five",
+    "seven",
+    "number",
+    "value",
+    "price",
+    "fee",
+    "hundred",
+    "percent",
+    "minority",
+    "population",
+    "people",
+    "crowd",
+    "bunch",
+    "plenty"
+   ],
+   "path_score": 7.2050027788200826,
+   "vocab_order_score": 4.15195999155776,
+   "n": 14
+  },
+  {
+   "j": 83,
+   "label": [
+    "computer",
+    "phone",
+    "internet"
+   ],
+   "order": [
+    "sprint",
+    "telephone",
+    "phone",
+    "apple",
+    "cloud",
+    "network",
+    "internet",
+    "computer",
+    "hardware",
+    "software",
+    "tool"
+   ],
+   "path_score": 5.6601553683839105,
+   "vocab_order_score": 4.490332146923953,
+   "n": 11
+  },
+  {
+   "j": 84,
+   "label": [
+    "page",
+    "theme",
+    "window"
+   ],
+   "order": [
+    "menu",
+    "button",
+    "window",
+    "theme",
+    "page",
+    "seepage"
+   ],
+   "path_score": 2.5421184311200338,
+   "vocab_order_score": 2.331775018436977,
+   "n": 6
+  },
+  {
+   "j": 85,
+   "label": [
+    "code",
+    "string",
+    "loop"
+   ],
+   "order": [
+    "fingerprint",
+    "registration",
+    "serial",
+    "code",
+    "text",
+    "string",
+    "loop",
+    "index",
+    "series",
+    "forecast",
+    "log",
+    "furnace",
+    "fury"
+   ],
+   "path_score": 4.940138285571847,
+   "vocab_order_score": 3.895468196573761,
+   "n": 13
+  },
+  {
+   "j": 86,
+   "label": [
+    "weapon",
+    "knife",
+    "gun"
+   ],
+   "order": [
+    "cannon",
+    "gun",
+    "weapon",
+    "blade",
+    "knife",
+    "key",
+    "keyboard",
+    "bulb",
+    "horn",
+    "tail",
+    "head",
+    "hat"
+   ],
+   "path_score": 6.363750965661506,
+   "vocab_order_score": 4.7040534856138265,
+   "n": 12
+  },
+  {
+   "j": 87,
+   "label": [
+    "vision",
+    "glass",
+    "eye"
+   ],
+   "order": [
+    "artifact",
+    "reflection",
+    "surface",
+    "cone",
+    "plate",
+    "disc",
+    "cd",
+    "oracle",
+    "tableware",
+    "crystal",
+    "glass",
+    "lens",
+    "camera",
+    "vision",
+    "eye",
+    "pupil"
+   ],
+   "path_score": 7.524522019148913,
+   "vocab_order_score": 4.404709006334763,
+   "n": 16
+  },
+  {
+   "j": 88,
+   "label": [
+    "kilometer",
+    "mile",
+    "size"
+   ],
+   "order": [
+    "benchmark",
+    "performance",
+    "delay",
+    "minute",
+    "mink",
+    "medium",
+    "size",
+    "inch",
+    "magnitude",
+    "meter",
+    "kilometer",
+    "mile",
+    "marathon",
+    "endurance",
+    "train",
+    "rail"
+   ],
+   "path_score": 7.870119172927978,
+   "vocab_order_score": 4.397243567228668,
+   "n": 16
+  },
+  {
+   "j": 89,
+   "label": [
+    "corner",
+    "border",
+    "bottom"
+   ],
+   "order": [
+    "bridge",
+    "fence",
+    "border",
+    "boundary",
+    "gate",
+    "hole",
+    "bottom",
+    "top",
+    "center",
+    "corner",
+    "side",
+    "direction",
+    "angle",
+    "round",
+    "cent"
+   ],
+   "path_score": 7.354108311757714,
+   "vocab_order_score": 5.588851743388855,
+   "n": 15
+  },
+  {
+   "j": 90,
+   "label": [
+    "line",
+    "cord",
+    "wire"
+   ],
+   "order": [
+    "carriage",
+    "line",
+    "curve",
+    "chord",
+    "cord",
+    "wire",
+    "gauge",
+    "steeple",
+    "drizzle",
+    "hose",
+    "pipe",
+    "vein",
+    "stroke"
+   ],
+   "path_score": 6.253250480394598,
+   "vocab_order_score": 4.543480183762489,
+   "n": 13
+  },
+  {
+   "j": 91,
+   "label": [
+    "planet",
+    "universe",
+    "space"
+   ],
+   "order": [
+    "space",
+    "universe",
+    "galaxy",
+    "planet",
+    "mars",
+    "moon",
+    "globe",
+    "world"
+   ],
+   "path_score": 4.0565880830606,
+   "vocab_order_score": 3.6599961353390653,
+   "n": 8
+  },
+  {
+   "j": 92,
+   "label": [
+    "science",
+    "chemistry",
+    "scientist"
+   ],
+   "order": [
+    "abundance",
+    "pollution",
+    "environment",
+    "ecology",
+    "nature",
+    "biology",
+    "scientist",
+    "science",
+    "physics",
+    "energy",
+    "proton",
+    "atom",
+    "molecule",
+    "chemistry",
+    "laboratory"
+   ],
+   "path_score": 8.27440799211292,
+   "vocab_order_score": 5.285582376682923,
+   "n": 15
+  },
+  {
+   "j": 93,
+   "label": [
+    "aviation",
+    "flight",
+    "plane"
+   ],
+   "order": [
+    "jet",
+    "plane",
+    "flight",
+    "aviation",
+    "pilot"
+   ],
+   "path_score": 2.883610422602045,
+   "vocab_order_score": 2.6050034707761327,
+   "n": 5
+  },
+  {
+   "j": 94,
+   "label": [
+    "departure",
+    "journey",
+    "travel"
+   ],
+   "order": [
+    "avenue",
+    "street",
+    "highway",
+    "cab",
+    "taxi",
+    "airport",
+    "travel",
+    "trip",
+    "journey",
+    "voyage",
+    "arrival",
+    "departure",
+    "exit",
+    "withdrawal"
+   ],
+   "path_score": 8.034513611261017,
+   "vocab_order_score": 6.057937778727592,
+   "n": 14
+  },
+  {
+   "j": 95,
+   "label": [
+    "vehicle",
+    "automobile",
+    "car"
+   ],
+   "order": [
+    "basket",
+    "bicycle",
+    "mechanic",
+    "motor",
+    "engine",
+    "machine",
+    "factory",
+    "driver",
+    "automobile",
+    "car",
+    "vehicle",
+    "wagon",
+    "bus"
+   ],
+   "path_score": 7.285373004908549,
+   "vocab_order_score": 6.170553072615748,
+   "n": 13
+  },
+  {
+   "j": 96,
+   "label": [
+    "business",
+    "industry",
+    "company"
+   ],
+   "order": [
+    "consumer",
+    "business",
+    "corporation",
+    "company",
+    "industry",
+    "production",
+    "maker",
+    "creator",
+    "development",
+    "construction",
+    "infrastructure",
+    "architecture",
+    "implement",
+    "operation",
+    "equipment",
+    "object"
+   ],
+   "path_score": 8.776455265083811,
+   "vocab_order_score": 6.1347274377615815,
+   "n": 16
+  },
+  {
+   "j": 97,
+   "label": [
+    "itself"
+   ],
+   "order": [
+    "brave",
+    "gentle",
+    "calm",
+    "boring",
+    "rude",
+    "honest",
+    "kind",
+    "clever",
+    "funny",
+    "curious",
+    "strange",
+    "slow",
+    "small",
+    "young",
+    "patient",
+    "cold"
+   ],
+   "path_score": 6.429775830540266,
+   "vocab_order_score": 6.018463051061927,
+   "n": 16
+  }
+ ],
+ "embeddings_sha256": "abaf72745669f4e3831141542053acbb1836d692901d89050e62781c0f808098",
+ "mean_gain": 1.3312496003732435
+}

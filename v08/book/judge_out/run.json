@@ -1,0 +1,49 @@
+{
+ "group": "teich-v08-judge",
+ "jobs": {
+  "shard_31_41": {
+   "rc": 0,
+   "seconds": 320
+  },
+  "shard_21_31": {
+   "rc": 0,
+   "seconds": 516
+  },
+  "shard_11_21": {
+   "rc": 0,
+   "seconds": 660
+  },
+  "shard_0_11": {
+   "rc": 0,
+   "seconds": 845
+  },
+  "merge": {
+   "rc": 0,
+   "seconds": 1
+  },
+  "replay_tamper": {
+   "rc": 1,
+   "seconds": 3
+  },
+  "suites": {
+   "rc": 0,
+   "seconds": 8
+  },
+  "replay_14160": {
+   "rc": 0,
+   "seconds": 2595
+  },
+  "replay_14120": {
+   "rc": 0,
+   "seconds": 2868
+  },
+  "judge": {
+   "rc": 0,
+   "seconds": 67
+  }
+ },
+ "failed": [
+  "replay_tamper"
+ ],
+ "seconds": 3795
+}

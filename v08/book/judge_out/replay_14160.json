@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "complete": true,
+ "ops": 53,
+ "public_records": 453,
+ "sealed_records": 187,
+ "end_seq": 453,
+ "n": 781408,
+ "life": 14160,
+ "variant": "main",
+ "days": 10,
+ "cut_seq": 453,
+ "public_kept": 453,
+ "sealed_kept": 187,
+ "life_blob_sha256": "a5c6c70d79f6bb72109fc6ef7a19dedeb9434484d78dc9d7e065e8c47246dede",
+ "tampered": false
+}
