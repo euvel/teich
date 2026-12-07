@@ -33,6 +33,7 @@ Read once, with the founder, on 2026-12-05. Full report: [book/REPORT_verdict_v0
 - Spec: [book/V08_SPEC_v1.md](book/V08_SPEC_v1.md) (with its amendments) · pre-registration: [book/PREREG_V08.md](book/PREREG_V08.md)
 - Anchors in the teich-03 seat chain, made before any scored life was lived: [book/ANCHOR_v08_prereg.json](book/ANCHOR_v08_prereg.json)
   (pre-registration, build manifest, hashes frozen before the rehearsal); the verdict anchors: [book/ANCHOR_v08_verdict.json](book/ANCHOR_v08_verdict.json)
+- **The 30 lives themselves** (public, 154 MB, checksums equal to `camp.json`): https://www.kaggle.com/datasets/mhmdrzaqjvnd/teich-v08-lives
 - The judge's outputs: [book/judge_out/](book/judge_out/) (`verdict.json`, `camp.json` with the sha256 of every one of the 30 lives, replays, suites)
 - The build, byte-identical to the anchored manifest [book/MANIFEST_camp_v08.sha256](book/MANIFEST_camp_v08.sha256): [build/](build/)
   (`twist_v08.bin` is not committed: `genesis_twist_v08.py` regenerates it, sha `037869de…`, in every kernel)
