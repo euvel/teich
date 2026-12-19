@@ -1,0 +1,16 @@
+{
+ "signed": {
+  "seal": {
+   "day": 56,
+   "head": "6bf12fd98458b0c4412d7487258173a8c133cd92bab9b1bfa4ee71b925111c09",
+   "n": 4915622,
+   "seat": "teich-05",
+   "seq": 795,
+   "t0": 1792765970.0,
+   "v": "teich-seal-1"
+  },
+  "sig": "f993d3340d86cda1e6abf0bf54b02dd4e188b62820b8c3b426d3f9050db0e3c6660d6d2ae0107f78dd6a939d731bfada646813dff3b45ee168b023286f679105",
+  "pub": "3751bf8083f085f2f4c96087f07710103cc6c1bf73ae549900f54df7889af1a3"
+ },
+ "latest_round_seen": 6741962
+}
